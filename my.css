@@ -1,0 +1,39 @@
+.boks-wrapper {
+ display: flex;
+margin-top: 140px;
+}
+
+.boks-text-box {
+  width: 400px;
+  height: 100px;
+}
+
+.boks-box {
+  margin-left: 320px;
+}
+
+.boks-text {
+  color: #1B3C53;
+  font-size: 20px;
+}
+
+.boks-desc {
+  color:#456882 ;
+ font-size: 45px;
+margin-left: 80px;
+}
+
+.boks-item {
+  font-size: 20px;
+}
+
+.boks-pic{
+  width: 410px;
+  border-radius: 20px;
+  transition: transform 0.6s;
+  margin-right: 30px;
+}
+
+.boks-pic:hover {
+transform: scale(1.1);
+}

@@ -1,0 +1,26 @@
+.family-main-title {
+  margin-block: 0 100px;
+  font-size: 80px;
+  color: #1B3C53;
+  text-align: center;
+}
+
+.family-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+}
+
+.family-item {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+.family-pic {
+  width: 400px;
+}
